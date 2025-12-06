@@ -11,8 +11,8 @@
 <body>
 <header>
 <div class="container">
-<h1>ダイアログボックスを表示する</h1>
-<h2>アラートダイアログボックスを表示する</h2>
+<h1>HTMLを書き換える</h1>
+<h2>要素を取得する</h2>
 </div><!-- /.container -->
 </header>
 <main>
@@ -29,8 +29,11 @@
 </footer>
 <script>
     'use strict';
-    //getElementByIdメソッドで指定したid名を持つ要素を取得
-    console.log(document.getElementById('choice'));
+    /*getElementByIdメソッドで指定したid名を持つ要素を取得
+    console.log(document.getElementById('choice')); */
+
+    //取得した要素のコンテンツの書き換え
+    document.getElementById('choice').textContent = new Date();
 </script>
 </body>
 </html>
